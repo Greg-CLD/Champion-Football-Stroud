@@ -1,14 +1,23 @@
 {
   "featuredVideo": {
-    "title": "Post-Match Reaction | Tamworth (H)",
-    "videoId": "UDWIm0QuVzQ",
-    "publishedAt": "2026-11-28T18:31:56+00:00",
-    "watchUrl": "https://www.youtube.com/watch?v=UDWIm0QuVzQ",
-    "embedUrl": "https://www.youtube-nocookie.com/embed/UDWIm0QuVzQ",
-    "thumbnailUrl": "https://i.ytimg.com/vi/UDWIm0QuVzQ/hqdefault.jpg",
-    "score": 0
+    "title": "Match Highlights | FGR 3-1 Tamworth",
+    "videoId": "L7PrtY6Z-ZQ",
+    "publishedAt": "2026-11-28T21:00:11+00:00",
+    "watchUrl": "https://www.youtube.com/watch?v=L7PrtY6Z-ZQ",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/L7PrtY6Z-ZQ",
+    "thumbnailUrl": "https://i.ytimg.com/vi/L7PrtY6Z-ZQ/hqdefault.jpg",
+    "score": 25
   },
   "videos": [
+    {
+      "title": "Match Highlights | FGR 3-1 Tamworth",
+      "videoId": "L7PrtY6Z-ZQ",
+      "publishedAt": "2026-11-28T21:00:11+00:00",
+      "watchUrl": "https://www.youtube.com/watch?v=L7PrtY6Z-ZQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/L7PrtY6Z-ZQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/L7PrtY6Z-ZQ/hqdefault.jpg",
+      "score": 25
+    },
     {
       "title": "Post-Match Reaction | Tamworth (H)",
       "videoId": "UDWIm0QuVzQ",
@@ -44,16 +53,7 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/tXuZ189_P0k",
       "thumbnailUrl": "https://i.ytimg.com/vi/tXuZ189_P0k/hqdefault.jpg",
       "score": 0
-    },
-    {
-      "title": "📦 Retail Mike's Sunday message, there are some big offers coming next week #WeAreFGR #sunday #boxes",
-      "videoId": "mjQGY0-lL-g",
-      "publishedAt": "2026-11-22T18:00:05+00:00",
-      "watchUrl": "https://www.youtube.com/watch?v=mjQGY0-lL-g",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/mjQGY0-lL-g",
-      "thumbnailUrl": "https://i.ytimg.com/vi/mjQGY0-lL-g/hqdefault.jpg",
-      "score": 0
     }
   ],
-  "fetchedAt": "2026-11-28T19:05:02Z"
+  "fetchedAt": "2026-11-29T00:46:36Z"
 }
