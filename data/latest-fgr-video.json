@@ -1,14 +1,23 @@
 {
   "featuredVideo": {
-    "title": "Match Highlights | Aldershot 2-5 FGR",
-    "videoId": "MgC6w8maqTs",
-    "publishedAt": "2026-12-05T21:00:31+00:00",
-    "watchUrl": "https://www.youtube.com/watch?v=MgC6w8maqTs",
-    "embedUrl": "https://www.youtube-nocookie.com/embed/MgC6w8maqTs",
-    "thumbnailUrl": "https://i.ytimg.com/vi/MgC6w8maqTs/hqdefault.jpg",
+    "title": "Match Highlights | Hartlepool 1-1 FGR",
+    "videoId": "rksqv2yulwU",
+    "publishedAt": "2026-12-09T07:55:01+00:00",
+    "watchUrl": "https://www.youtube.com/watch?v=rksqv2yulwU",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/rksqv2yulwU",
+    "thumbnailUrl": "https://i.ytimg.com/vi/rksqv2yulwU/hqdefault.jpg",
     "score": 25
   },
   "videos": [
+    {
+      "title": "Match Highlights | Hartlepool 1-1 FGR",
+      "videoId": "rksqv2yulwU",
+      "publishedAt": "2026-12-09T07:55:01+00:00",
+      "watchUrl": "https://www.youtube.com/watch?v=rksqv2yulwU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/rksqv2yulwU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/rksqv2yulwU/hqdefault.jpg",
+      "score": 25
+    },
     {
       "title": "Match Highlights | Aldershot 2-5 FGR",
       "videoId": "MgC6w8maqTs",
@@ -44,16 +53,7 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/zluX_DVxq0o",
       "thumbnailUrl": "https://i.ytimg.com/vi/zluX_DVxq0o/hqdefault.jpg",
       "score": 0
-    },
-    {
-      "title": "Josh Bowen & Tre Pemberton Post-Match Reaction | Aldershot (A)",
-      "videoId": "RU51OoLuZiQ",
-      "publishedAt": "2026-12-05T18:23:31+00:00",
-      "watchUrl": "https://www.youtube.com/watch?v=RU51OoLuZiQ",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/RU51OoLuZiQ",
-      "thumbnailUrl": "https://i.ytimg.com/vi/RU51OoLuZiQ/hqdefault.jpg",
-      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-08T23:59:30Z"
+  "fetchedAt": "2026-12-09T11:03:15Z"
 }
