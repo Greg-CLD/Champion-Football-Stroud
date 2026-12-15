@@ -1,22 +1,31 @@
 {
   "featuredVideo": {
-    "title": "Match Highlights | Hartlepool 1-1 FGR",
-    "videoId": "rksqv2yulwU",
-    "publishedAt": "2026-12-09T07:55:01+00:00",
-    "watchUrl": "https://www.youtube.com/watch?v=rksqv2yulwU",
-    "embedUrl": "https://www.youtube-nocookie.com/embed/rksqv2yulwU",
-    "thumbnailUrl": "https://i.ytimg.com/vi/rksqv2yulwU/hqdefault.jpg",
-    "score": 25
+    "title": "First Word | Rico Browne",
+    "videoId": "ndL30tAlDGs",
+    "publishedAt": "2026-12-14T15:30:36+00:00",
+    "watchUrl": "https://www.youtube.com/watch?v=ndL30tAlDGs",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/ndL30tAlDGs",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ndL30tAlDGs/hqdefault.jpg",
+    "score": 0
   },
   "videos": [
     {
-      "title": "Match Highlights | Hartlepool 1-1 FGR",
-      "videoId": "rksqv2yulwU",
-      "publishedAt": "2026-12-09T07:55:01+00:00",
-      "watchUrl": "https://www.youtube.com/watch?v=rksqv2yulwU",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/rksqv2yulwU",
-      "thumbnailUrl": "https://i.ytimg.com/vi/rksqv2yulwU/hqdefault.jpg",
-      "score": 25
+      "title": "First Word | Rico Browne",
+      "videoId": "ndL30tAlDGs",
+      "publishedAt": "2026-12-14T15:30:36+00:00",
+      "watchUrl": "https://www.youtube.com/watch?v=ndL30tAlDGs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ndL30tAlDGs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ndL30tAlDGs/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "title": "Josh Bowen Pre-Match | Barrow (A)",
+      "videoId": "M-RRK9bbqk8",
+      "publishedAt": "2026-12-14T14:01:13+00:00",
+      "watchUrl": "https://www.youtube.com/watch?v=M-RRK9bbqk8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/M-RRK9bbqk8",
+      "thumbnailUrl": "https://i.ytimg.com/vi/M-RRK9bbqk8/hqdefault.jpg",
+      "score": 0
     },
     {
       "title": "Opposition Insight | Worthing (A)",
@@ -37,15 +46,6 @@
       "score": 0
     },
     {
-      "title": "Jonathan Gould & Oli Ewing Post-Match Reaction | Hartlepool (A)",
-      "videoId": "bDTcNr2I-EI",
-      "publishedAt": "2026-12-08T22:56:43+00:00",
-      "watchUrl": "https://www.youtube.com/watch?v=bDTcNr2I-EI",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/bDTcNr2I-EI",
-      "thumbnailUrl": "https://i.ytimg.com/vi/bDTcNr2I-EI/hqdefault.jpg",
-      "score": 0
-    },
-    {
       "title": "Yan Klukowski & Fil Mabete Post-Match Interview | Worthing (A)",
       "videoId": "-s3wsDxfh9o",
       "publishedAt": "2026-12-12T18:16:51+00:00",
@@ -55,5 +55,5 @@
       "score": -10
     }
   ],
-  "fetchedAt": "2026-12-14T10:34:29Z"
+  "fetchedAt": "2026-12-15T08:24:29Z"
 }
