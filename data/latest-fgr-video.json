@@ -1,14 +1,32 @@
 {
   "featuredVideo": {
-    "title": "Jonathan Gould Pre-Match | Scunthorpe (H)",
-    "videoId": "2iwvir7Swoo",
-    "publishedAt": "2026-12-18T12:00:29+00:00",
-    "watchUrl": "https://www.youtube.com/watch?v=2iwvir7Swoo",
-    "embedUrl": "https://www.youtube-nocookie.com/embed/2iwvir7Swoo",
-    "thumbnailUrl": "https://i.ytimg.com/vi/2iwvir7Swoo/hqdefault.jpg",
+    "title": "Opposition Insights | Scunthorpe United",
+    "videoId": "chvZqj1vuZ8",
+    "publishedAt": "2026-12-18T17:35:43+00:00",
+    "watchUrl": "https://www.youtube.com/watch?v=chvZqj1vuZ8",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/chvZqj1vuZ8",
+    "thumbnailUrl": "https://i.ytimg.com/vi/chvZqj1vuZ8/hqdefault.jpg",
     "score": 0
   },
   "videos": [
+    {
+      "title": "Opposition Insights | Scunthorpe United",
+      "videoId": "chvZqj1vuZ8",
+      "publishedAt": "2026-12-18T17:35:43+00:00",
+      "watchUrl": "https://www.youtube.com/watch?v=chvZqj1vuZ8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/chvZqj1vuZ8",
+      "thumbnailUrl": "https://i.ytimg.com/vi/chvZqj1vuZ8/hqdefault.jpg",
+      "score": 0
+    },
+    {
+      "title": "Jokūbas Mažionis | First Word",
+      "videoId": "5HZF62URXoU",
+      "publishedAt": "2026-12-18T13:00:36+00:00",
+      "watchUrl": "https://www.youtube.com/watch?v=5HZF62URXoU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/5HZF62URXoU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/5HZF62URXoU/hqdefault.jpg",
+      "score": 0
+    },
     {
       "title": "Jonathan Gould Pre-Match | Scunthorpe (H)",
       "videoId": "2iwvir7Swoo",
@@ -35,25 +53,7 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/M-RRK9bbqk8",
       "thumbnailUrl": "https://i.ytimg.com/vi/M-RRK9bbqk8/hqdefault.jpg",
       "score": 0
-    },
-    {
-      "title": "Opposition Insight | Worthing (A)",
-      "videoId": "_XTAAfa_BMI",
-      "publishedAt": "2026-12-11T16:55:11+00:00",
-      "watchUrl": "https://www.youtube.com/watch?v=_XTAAfa_BMI",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/_XTAAfa_BMI",
-      "thumbnailUrl": "https://i.ytimg.com/vi/_XTAAfa_BMI/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "title": "Yan Klukowski & Fil Mabete Post-Match Interview | Worthing (A)",
-      "videoId": "-s3wsDxfh9o",
-      "publishedAt": "2026-12-12T18:16:51+00:00",
-      "watchUrl": "https://www.youtube.com/watch?v=-s3wsDxfh9o",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/-s3wsDxfh9o",
-      "thumbnailUrl": "https://i.ytimg.com/vi/-s3wsDxfh9o/hqdefault.jpg",
-      "score": -10
     }
   ],
-  "fetchedAt": "2026-12-18T12:18:25Z"
+  "fetchedAt": "2026-12-18T17:48:30Z"
 }
