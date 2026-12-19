@@ -1,14 +1,23 @@
 {
   "featuredVideo": {
-    "title": "Opposition Insights | Scunthorpe United",
-    "videoId": "chvZqj1vuZ8",
-    "publishedAt": "2026-12-18T17:35:43+00:00",
-    "watchUrl": "https://www.youtube.com/watch?v=chvZqj1vuZ8",
-    "embedUrl": "https://www.youtube-nocookie.com/embed/chvZqj1vuZ8",
-    "thumbnailUrl": "https://i.ytimg.com/vi/chvZqj1vuZ8/hqdefault.jpg",
+    "title": "Jonathan Gould & Luke McNicholas Post-Match | Scunthorpe Utd (H)",
+    "videoId": "VxGZcvnFqps",
+    "publishedAt": "2026-12-19T20:21:55+00:00",
+    "watchUrl": "https://www.youtube.com/watch?v=VxGZcvnFqps",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/VxGZcvnFqps",
+    "thumbnailUrl": "https://i.ytimg.com/vi/VxGZcvnFqps/hqdefault.jpg",
     "score": 0
   },
   "videos": [
+    {
+      "title": "Jonathan Gould & Luke McNicholas Post-Match | Scunthorpe Utd (H)",
+      "videoId": "VxGZcvnFqps",
+      "publishedAt": "2026-12-19T20:21:55+00:00",
+      "watchUrl": "https://www.youtube.com/watch?v=VxGZcvnFqps",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/VxGZcvnFqps",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VxGZcvnFqps/hqdefault.jpg",
+      "score": 0
+    },
     {
       "title": "Opposition Insights | Scunthorpe United",
       "videoId": "chvZqj1vuZ8",
@@ -44,16 +53,7 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/ndL30tAlDGs",
       "thumbnailUrl": "https://i.ytimg.com/vi/ndL30tAlDGs/hqdefault.jpg",
       "score": 0
-    },
-    {
-      "title": "Josh Bowen Pre-Match | Barrow (A)",
-      "videoId": "M-RRK9bbqk8",
-      "publishedAt": "2026-12-14T14:01:13+00:00",
-      "watchUrl": "https://www.youtube.com/watch?v=M-RRK9bbqk8",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/M-RRK9bbqk8",
-      "thumbnailUrl": "https://i.ytimg.com/vi/M-RRK9bbqk8/hqdefault.jpg",
-      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-19T17:47:48Z"
+  "fetchedAt": "2026-12-19T21:02:03Z"
 }
