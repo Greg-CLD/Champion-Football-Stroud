@@ -1,14 +1,23 @@
 {
   "featuredVideo": {
-    "title": "Match Highlights | FGR 1-1 Scunthorpe",
-    "videoId": "lTLPaaWqQlU",
-    "publishedAt": "2026-12-20T07:55:32+00:00",
-    "watchUrl": "https://www.youtube.com/watch?v=lTLPaaWqQlU",
-    "embedUrl": "https://www.youtube-nocookie.com/embed/lTLPaaWqQlU",
-    "thumbnailUrl": "https://i.ytimg.com/vi/lTLPaaWqQlU/hqdefault.jpg",
+    "title": "Match Highlights | Kidderminster 0-4 FGR",
+    "videoId": "nSjvzz822I4",
+    "publishedAt": "2026-12-26T21:52:42+00:00",
+    "watchUrl": "https://www.youtube.com/watch?v=nSjvzz822I4",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/nSjvzz822I4",
+    "thumbnailUrl": "https://i.ytimg.com/vi/nSjvzz822I4/hqdefault.jpg",
     "score": 25
   },
   "videos": [
+    {
+      "title": "Match Highlights | Kidderminster 0-4 FGR",
+      "videoId": "nSjvzz822I4",
+      "publishedAt": "2026-12-26T21:52:42+00:00",
+      "watchUrl": "https://www.youtube.com/watch?v=nSjvzz822I4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/nSjvzz822I4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/nSjvzz822I4/hqdefault.jpg",
+      "score": 25
+    },
     {
       "title": "Match Highlights | FGR 1-1 Scunthorpe",
       "videoId": "lTLPaaWqQlU",
@@ -44,16 +53,7 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/SQERD0ZG0Po",
       "thumbnailUrl": "https://i.ytimg.com/vi/SQERD0ZG0Po/hqdefault.jpg",
       "score": 0
-    },
-    {
-      "title": "Jonathan Gould & Luke McNicholas Post-Match | Scunthorpe Utd (H)",
-      "videoId": "VxGZcvnFqps",
-      "publishedAt": "2026-12-19T20:21:55+00:00",
-      "watchUrl": "https://www.youtube.com/watch?v=VxGZcvnFqps",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/VxGZcvnFqps",
-      "thumbnailUrl": "https://i.ytimg.com/vi/VxGZcvnFqps/hqdefault.jpg",
-      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-26T20:16:15Z"
+  "fetchedAt": "2026-12-26T23:54:37Z"
 }
