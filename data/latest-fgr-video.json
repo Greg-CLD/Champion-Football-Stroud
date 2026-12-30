@@ -1,14 +1,23 @@
 {
   "featuredVideo": {
-    "title": "Match Highlights | Kidderminster 0-4 FGR",
-    "videoId": "nSjvzz822I4",
-    "publishedAt": "2026-12-26T21:52:42+00:00",
-    "watchUrl": "https://www.youtube.com/watch?v=nSjvzz822I4",
-    "embedUrl": "https://www.youtube-nocookie.com/embed/nSjvzz822I4",
-    "thumbnailUrl": "https://i.ytimg.com/vi/nSjvzz822I4/hqdefault.jpg",
+    "title": "Match Highlights | FGR 6-0 Solihull",
+    "videoId": "rkpegYAmPLc",
+    "publishedAt": "2026-12-29T22:12:32+00:00",
+    "watchUrl": "https://www.youtube.com/watch?v=rkpegYAmPLc",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/rkpegYAmPLc",
+    "thumbnailUrl": "https://i.ytimg.com/vi/rkpegYAmPLc/hqdefault.jpg",
     "score": 25
   },
   "videos": [
+    {
+      "title": "Match Highlights | FGR 6-0 Solihull",
+      "videoId": "rkpegYAmPLc",
+      "publishedAt": "2026-12-29T22:12:32+00:00",
+      "watchUrl": "https://www.youtube.com/watch?v=rkpegYAmPLc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/rkpegYAmPLc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/rkpegYAmPLc/hqdefault.jpg",
+      "score": 25
+    },
     {
       "title": "Match Highlights | Kidderminster 0-4 FGR",
       "videoId": "nSjvzz822I4",
@@ -19,6 +28,24 @@
       "score": 25
     },
     {
+      "title": "10 goals in two games and six unbeaten in the National League  #wearefgr",
+      "videoId": "Wn4cK9LJrgo",
+      "publishedAt": "2026-12-29T21:56:29+00:00",
+      "watchUrl": "https://www.youtube.com/watch?v=Wn4cK9LJrgo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Wn4cK9LJrgo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Wn4cK9LJrgo/hqdefault.jpg",
+      "score": 3
+    },
+    {
+      "title": "Josh Bowen & Ricardo Rees Post-Match | Solihull Moors (H)",
+      "videoId": "ixz3gP0UOek",
+      "publishedAt": "2026-12-29T22:10:59+00:00",
+      "watchUrl": "https://www.youtube.com/watch?v=ixz3gP0UOek",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ixz3gP0UOek",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ixz3gP0UOek/hqdefault.jpg",
+      "score": 0
+    },
+    {
       "title": "Josh Bowen & Kairo Mitchell Pre Solihull",
       "videoId": "KIaJPYJyYEY",
       "publishedAt": "2026-12-28T10:33:21+00:00",
@@ -26,34 +53,7 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/KIaJPYJyYEY",
       "thumbnailUrl": "https://i.ytimg.com/vi/KIaJPYJyYEY/hqdefault.jpg",
       "score": 0
-    },
-    {
-      "title": "Yan Klukowski & Max Robson Post-Match | Kidderminster (A)",
-      "videoId": "xwQTMRy0Cuk",
-      "publishedAt": "2026-12-26T18:03:11+00:00",
-      "watchUrl": "https://www.youtube.com/watch?v=xwQTMRy0Cuk",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/xwQTMRy0Cuk",
-      "thumbnailUrl": "https://i.ytimg.com/vi/xwQTMRy0Cuk/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "title": "Yan Klukowski & Tate Campbell Pre-Match | Kidderminster (H)",
-      "videoId": "ZhYSDpXo6w4",
-      "publishedAt": "2026-12-24T11:00:36+00:00",
-      "watchUrl": "https://www.youtube.com/watch?v=ZhYSDpXo6w4",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/ZhYSDpXo6w4",
-      "thumbnailUrl": "https://i.ytimg.com/vi/ZhYSDpXo6w4/hqdefault.jpg",
-      "score": 0
-    },
-    {
-      "title": "Opposition Insights | Kidderminster Harriers",
-      "videoId": "SQERD0ZG0Po",
-      "publishedAt": "2026-12-23T19:55:05+00:00",
-      "watchUrl": "https://www.youtube.com/watch?v=SQERD0ZG0Po",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/SQERD0ZG0Po",
-      "thumbnailUrl": "https://i.ytimg.com/vi/SQERD0ZG0Po/hqdefault.jpg",
-      "score": 0
     }
   ],
-  "fetchedAt": "2026-12-29T20:19:13Z"
+  "fetchedAt": "2026-12-30T01:28:43Z"
 }
